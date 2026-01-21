@@ -1,16 +1,18 @@
-## Hi there 👋
+##  py print("Hello World!")
 
-<!--
-**NathanPreviatto/NathanPreviatto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Sejam muito bem vindos, meu nome é Nathan!
 
-Here are some ideas to get you started:
+![Cachorrinho de óculos](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTUwanUzZDBsemJsZXFtMjNzOHUzOGxmaXFrOW81NHozanJxdXVmNiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9Qae1Vihkr8NyQAAFn/giphy.gif)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤓 Name: Nathan de Jesus Silveira Previatto
+
+📟 Year: 21/22y (2004)
+
+💻 Coding: Python, SQL
+
+🎯 Expertise: S.O (Windows & Linux) and Databases.
+
+Tenho um foco voltado para automações usando Python.
+ 
+Carreira focada no âmbito de DevOps!
+
